@@ -2,6 +2,8 @@
 
 ### Java Nuts — Coffee Data Engineering Platform
 
+[![Standalone example tests](https://github.com/javan-pohl/java-nuts-showcase/actions/workflows/example-tests.yml/badge.svg?branch=main)](https://github.com/javan-pohl/java-nuts-showcase/actions/workflows/example-tests.yml)
+
 [Engineering showcase — architecture, case studies, benchmarks and source code](https://github.com/javan-pohl/java-nuts-showcase)
 
 An end-to-end data engineering platform for discovering, extracting, structuring, and cataloging coffee products across thousands of heterogeneous e-commerce websites.
@@ -25,6 +27,8 @@ An end-to-end data engineering platform for discovering, extracting, structuring
 Technologies: Python, TypeScript, Playwright, Chromium, Beautiful Soup, PostgreSQL, NestJS, Next.js, OpenAI API, Langfuse, pytest, Jest, Linux, QEMU/KVM.
 
 ### Que Dicho — Language Technology & NLP
+
+[![Standalone example tests](https://github.com/javan-pohl/que-dicho-showcase/actions/workflows/example-tests.yml/badge.svg?branch=main)](https://github.com/javan-pohl/que-dicho-showcase/actions/workflows/example-tests.yml)
 
 [Engineering showcase — architecture, case studies, benchmarks and source code](https://github.com/javan-pohl/que-dicho-showcase)
 
