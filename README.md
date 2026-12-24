@@ -4,7 +4,7 @@
 
 An end-to-end data engineering platform for discovering, extracting, structuring, and cataloging coffee products across thousands of heterogeneous e-commerce websites.
 
-- Architected a full-stack platform integrating automated website discovery, web scraping, ETL pipelines, relational data modeling, REST APIs, and a consumer-facing web application. Extracted **over 32,000 products across 3,400+ websites without requiring site-specific scrapers**.
+- Architected an end-to-end data engineering platform using Python, PostgreSQL, NestJS and Next.js, integrating generalized web scraping, ETL pipelines, REST APIs and relational data modeling. Successfully processed over **3,500 websites** and extracted over **32,000 products across 2,000+ websites** without requiring site-specific scrapers.
 
 - Engineered adaptive fetch strategies, Playwright-based browser automation, HTML parsing, and multi-signal product detection across heterogeneous e-commerce platforms. Developed algorithms for identifying relevant page content and removing navigation, unrelated product listings, and other extraneous elements. Achieved an observed **79% reduction in median webpage processing time**.
 
