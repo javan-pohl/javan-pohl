@@ -28,6 +28,8 @@ Technologies: Python, TypeScript, Playwright, Chromium, Beautiful Soup, PostgreS
 
 Que Dicho is a language-learning application that allows users to save personalized, AI-generated audio recordings of their translated phrases.
 
+[Engineering showcase — architecture, case studies, benchmarks and source code](https://github.com/javan-pohl/que-dicho-showcase)
+
 Perhaps the most technically ambitious aspect of Que Dicho is its ability to identify the original dictionary form of virtually any word encountered in a conversational phrase—even when irregular conjugations, grammatical transformations, and contextual ambiguity make conventional dictionary lookups ineffective.
 
 - Architected a multi-stage natural language processing system integrating morphological analysis, lemmatization, dictionary-backed candidate retrieval, and LLM-assisted contextual disambiguation to resolve words and their meanings in context.
