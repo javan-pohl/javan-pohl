@@ -26,16 +26,18 @@ Technologies: Python, TypeScript, Playwright, Chromium, Beautiful Soup, PostgreS
 
 ### Que Dicho — Language Technology & NLP
 
-Que Dicho is a language-learning application that allows users to save personalized, AI-generated audio recordings of their translated phrases.
-
 [Engineering showcase — architecture, case studies, benchmarks and source code](https://github.com/javan-pohl/que-dicho-showcase)
 
-Perhaps the most technically ambitious aspect of Que Dicho is its ability to identify the original dictionary form of virtually any word encountered in a conversational phrase—even when irregular conjugations, grammatical transformations, and contextual ambiguity make conventional dictionary lookups ineffective.
+Que Dicho is a language-learning application that allows users to save personalized, AI-generated audio recordings of their translated phrases.
+
+Perhaps the most technically ambitious aspect of Que Dicho is its ability to connect words encountered in conversational phrases to their original dictionary entries—even when irregular conjugations, grammatical transformations, and contextual ambiguity make conventional dictionary lookups ineffective.
 
 - Architected a multi-stage natural language processing system integrating morphological analysis, lemmatization, dictionary-backed candidate retrieval, and LLM-assisted contextual disambiguation to resolve words and their meanings in context.
 
-- Designed and optimized an indexed lexical database supporting **over 3 million linguistic word forms and 110,000 canonical dictionary entries**, achieving sub-millisecond p95 indexed lookup latency.
+- Designed and optimized an indexed lexical database supporting **3.42 million indexed word-form rows and 110,188 canonical dictionary entries**, achieving **0.46 ms p95 indexed accent-insensitive word-form lookup latency** in local PostgreSQL benchmarks.
 
-- Developed ETL pipelines for integrating multilingual dictionary datasets, importing **671,000+ dictionary records in 40 seconds** and merging more than 254,000 English definitions.
+- Developed ETL pipelines integrating multilingual dictionary datasets and generating approximately **1.63 million fused-clitic surface forms across more than 12,000 verb headwords** in a documented historical build.
 
-- Developed custom algorithms to resolve ambiguous word senses, irregular conjugations, pronominal verbs, and compound clitic constructions, combining deterministic linguistic rules with LLM-assisted contextual analysis.
+- Developed custom linguistic algorithms to resolve irregular conjugations, ambiguous homographs, pronominal verbs, and compound clitic constructions, supported by an extensive regression suite with **584 passing tests**.
+
+Technologies: TypeScript, Node.js, Express, React, PostgreSQL, Prisma, Stanza, OpenAI API, whisper.cpp, FFmpeg, Vitest, Playwright.
