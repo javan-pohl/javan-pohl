@@ -2,6 +2,8 @@
 
 ### Java Nuts — Coffee Data Engineering Platform
 
+[Engineering showcase — architecture, case studies, benchmarks and source code](https://github.com/javan-pohl/java-nuts-showcase)
+
 An end-to-end data engineering platform for discovering, extracting, structuring, and cataloging coffee products across thousands of heterogeneous e-commerce websites.
 
 - Architected an end-to-end data engineering platform using Python, PostgreSQL, NestJS and Next.js, integrating generalized web scraping, ETL pipelines, REST APIs and relational data modeling. Successfully processed over **3,500 websites** and extracted over **32,000 products across 2,000+ websites** without requiring site-specific scrapers.
